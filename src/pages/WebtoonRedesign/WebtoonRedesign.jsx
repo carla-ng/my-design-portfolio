@@ -6,6 +6,8 @@ import useFadeIn from '../../hooks/useFadeIn';
 import HomeAnalysis from '../../assets/images/webtoon-redesign/webtoon-home_analysis.jpg';
 import HomeSketch from '../../assets/images/webtoon-redesign/webtoon-home_sketch.jpg';
 import HomeWireframe from '../../assets/images/webtoon-redesign/webtoon-home_wireframe.jpg';
+import StyleGuideDesktop from '../../assets/images/webtoon-redesign/webtoon-style-guide_desktop.png';
+import StyleGuideMobile from '../../assets/images/webtoon-redesign/webtoon-style-guide_mobile.png';
 
 
 const WebtoonRedesign = () => {
@@ -287,6 +289,34 @@ const WebtoonRedesign = () => {
                                 </button>
                             )}
 
+                        </div>
+                    </div>
+
+                    <div className="home-style-guide">
+                        <h4 className="dark-title">Creación de la guía de estilos</h4>
+
+                        <p>
+                            Una vez definida la estructura de la Home mediante un wireframe, se elaboró una guía de estilos para establecer las bases visuales del rediseño. En ella se definieron la paleta cromática, la tipografía, la escala de espaciado, los border-radius y la iconografía, tomando como referencia la identidad visual de WEBTOON.
+                        </p>
+
+                        <p>
+                            Esta guía servirá como referencia para mantener la coherencia visual en el diseño de la interfaz y sus componentes.
+                        </p>
+
+                        <div className="img-wrapper desktop">
+                            <img
+                                src={ StyleGuideDesktop }
+                                alt="Guia de estilos para la app"
+                                className="img-file style-guide"
+                            />
+                        </div>
+
+                        <div className="img-wrapper mobile">
+                            <img
+                                src={ StyleGuideMobile }
+                                alt="Guia de estilos para la app"
+                                className="img-file style-guide"
+                            />
                         </div>
                     </div>
 

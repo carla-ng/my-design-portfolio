@@ -69,6 +69,15 @@
                 &.moodboard, &.ui-one, &.screens-img { max-width: 1100px; }
             }
 
+            .desktop {
+                @media ( max-width: 829px ) { display: none; }
+                @media ( min-width: 830px ) { display: block; }
+            }
+            .mobile {
+                @media ( max-width: 829px ) { display: block; }
+                @media ( min-width: 830px ) { display: none; }
+            }
+
             .video-wrapper {
                 display: flex;
                 margin: 4rem auto;
@@ -197,6 +206,8 @@
 
                 .toggle-button { display: flex; }
                 .toggle-less { display: none; }
+
+                .style-guide { width: 100%; }
             }
 
             .highlighted-box {
